@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Дякую</title>
+    <style>
+      :root {
+        --bg: #0f172a;
+        --accent1: #06b6d4;
+        --accent2: #7c3aed;
+      }
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+      }
+      body {
+        display: grid;
+        place-items: center;
+        background: radial-gradient(
+            1200px 600px at 10% 10%,
+            rgba(124, 58, 237, 0.12),
+            transparent
+          ),
+          radial-gradient(
+            1000px 500px at 90% 90%,
+            rgba(6, 182, 212, 0.08),
+            transparent
+          );
+        background-color: var(--bg);
+        font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto,
+          "Helvetica Neue", Arial;
+        color: #fff;
+      }
+      .card {
+        text-align: center;
+        padding: 3.5rem 2.5rem;
+        border-radius: 24px;
+        backdrop-filter: blur(6px) saturate(120%);
+        box-shadow: 0 8px 30px rgba(2, 6, 23, 0.6);
+        background: linear-gradient(
+          180deg,
+          rgba(224, 139, 4, 0.04),
+          rgba(213, 130, 6, 0.02)
+        );
+      }
+      h1 {
+        margin: 0 0 0.5rem 0;
+        font-size: 5.2rem;
+        letter-spacing: 0.02em;
+        line-height: 0.95;
+        background: linear-gradient(90deg, #b57b09, #ff620f);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        filter: drop-shadow(0 6px 18px rgba(217, 89, 10, 0.6));
+        animation: float 3.6s ease-in-out infinite;
+      }
+      p {
+        margin: 0;
+        font-size: 1rem;
+        opacity: 0.8;
+      }
+      @keyframes float {
+        0% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-6px);
+        }
+        100% {
+          transform: translateY(0);
+        }
+      }
+      /* small screen adjustments */
+      @media (max-width: 520px) {
+        .card {
+          padding: 2rem;
+        }
+        h1 {
+          font-size: 3.2rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card" role="main" aria-label="Повідомлення подяки">
+      <h1>Особиста подяка від мене що стали частиною збору</h1>
+      <p>Разом до миру❤️‍🩹</p>
+    </main>
+  </body>
+</html>
